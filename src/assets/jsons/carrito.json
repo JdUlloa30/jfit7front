@@ -1,0 +1,21 @@
+{
+  "id": "1",
+  "id_usuario": "1",
+  "productos": [
+    {
+      "id": "1",
+      "nombre": "Science Sarms 1",
+      "precio": "20.5",
+      "cantidad": "1"
+    },
+    {
+      "id": "2",
+      "nombre": "Science Sarms 2",
+      "precio": "20.5",
+      "cantidad": "2"
+    }
+  ],
+  "total": "1000",
+  "fecha": "2020-10-10",
+  "estado": "activo"
+}

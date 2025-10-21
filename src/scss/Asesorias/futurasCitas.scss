@@ -1,0 +1,176 @@
+@import "../variables";
+
+#futuras-citas {
+  padding: 30px 30px 100px 30px;
+  .first-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    h2 {
+      margin: 0;
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: $primary-color;
+    }
+    select {
+      width: auto;
+      height: 1.8rem;
+      font-size: 1rem;
+      font-weight: 500;
+      color: $primary-color;
+      background-color: $primary-color-extra-opacity;
+      border: 1px solid $primary-color;
+      border-radius: 8px;
+      outline: none;
+      &:focus {
+        border: 1px solid $primary-color;
+      }
+    }
+  }
+  .citas--container {
+    margin-top: 20px;
+    padding: 0 20px;
+    .cita {
+      margin-bottom: 30px;
+      .cita--header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        h3 {
+          margin: 0;
+          font-size: 1.2rem;
+          font-weight: 500;
+        }
+        p {
+          margin: 0;
+          font-size: 1rem;
+          font-weight: 500;
+          color: $primary-color;
+        }
+      }
+      .cita--body {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        p {
+          margin: 0;
+          font-size: 1rem;
+          font-weight: 600;
+          color: $sutil-color;
+          &.descripcion {
+            font-weight: 500;
+            color: $secondary-color;
+          }
+          &.pendiente {
+            color: rgb(211, 180, 1);
+          }
+          &.atendida {
+            color: red;
+          }
+        }
+      }
+    }
+  }
+  button {
+    width: 100%;
+    height: 2.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+    color: $background-color;
+    background-color: $primary-color;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+    cursor: pointer;
+  }
+}
+#popUpSolicitarCita {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  width: -webkit-fill-available;
+  height: 100vh;
+  padding: 50px 20px;
+  background-color: $sutil-color;
+  .popUpSolicitarCita--container {
+    background-color: $background-color;
+    padding: 20px;
+    border-radius: 15px;
+    .popUpSolicitarCita--header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px;
+      h3 {
+        margin: 0;
+        font-size: 1.5rem;
+        font-weight: 500;
+        color: $primary-color;
+      }
+      button {
+        padding: 6px 8px;
+        font-size: 0.8rem;
+        font-weight: 600;
+        color: $background-color;
+        background-color: $primary-color;
+        border: none;
+        border-radius: 50%;
+        outline: none;
+        cursor: pointer;
+      }
+    }
+    .popUpSolicitarCita--body {
+        .popUpSolicitarCita--body--form{
+            margin-top: 10px;
+            margin-bottom: 20px;
+            .input--container{
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                margin-bottom: 10px;
+                label{
+                    font-size: 1rem;
+                    font-weight: 500;
+                }
+                input{
+                    width: 50%;
+                    font-size: 1rem;
+                    font-weight: 500;
+                    color: $secondary-color;
+                    background-color: $sutil-color-extra-transparency;
+                    border: 1px solid $secondary-color;
+                    border-radius: 5px;
+                    outline: none;
+                }
+                &:last-of-type{
+                    flex-direction: column;
+                    align-items: flex-start;
+                    label{
+                        margin-bottom: 5px;
+                    }
+                    textarea{
+                        width: 95%;
+                        font-size: 1rem;
+                    }
+                }
+            }
+        }
+    }
+    .popUpSolicitarCita--footer{
+        button{
+            width: 100%;
+            height: 2.5rem;
+            font-size: 1rem;
+            font-weight: 600;
+            color: $background-color;
+            background-color: $primary-color;
+            border: none;
+            border-radius: 8px;
+            outline: none;
+            cursor: pointer;
+        }
+    }
+  }
+}

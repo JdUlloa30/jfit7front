@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1",
+    "nombre": "Sentadilla",
+    "descripcion": "Sentadilla con barra",
+    "video": "https://www.youtube.com/watch?v=1uDiWYfZzvE"
+  },
+  {
+    "id": "2",
+    "nombre": "Press de banca",
+    "descripcion": "Press de banca con barra",
+    "video": "https://www.youtube.com/watch?v=1uDiWYfZzvE"
+  },
+  {
+    "id": "3",
+    "nombre": "Peso muerto",
+    "descripcion": "Peso muerto con barra",
+    "video": "https://www.youtube.com/watch?v=1uDiWYfZzvE"
+  }
+]

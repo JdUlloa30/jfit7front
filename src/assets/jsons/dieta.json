@@ -1,0 +1,136 @@
+[
+  {
+    "nombre": "Desayuno",
+    "opciones": [
+      [
+        {
+          "comida": "Arros",
+          "cantidad": 30,
+          "unidad": "gramos"
+        },
+        {
+          "comida": "Huevo",
+          "cantidad": 2,
+          "unidad": "unidades"
+        },
+        {
+          "comida": "Aceite",
+          "cantidad": 10,
+          "unidad": "gramos"
+        }
+      ],
+      [
+        {
+          "comida": "Arros",
+          "cantidad": 30,
+          "unidad": "gramos"
+        },
+        {
+          "comida": "Huevo",
+          "cantidad": 2,
+          "unidad": "unidades"
+        },
+        {
+          "comida": "Aceite",
+          "cantidad": 10,
+          "unidad": "gramos"
+        }
+      ],
+      [
+        {
+          "comida": "Pan",
+          "cantidad": 30,
+          "unidad": "gramos"
+        },
+        {
+          "comida": "Mantequilla",
+          "cantidad": 10,
+          "unidad": "gramos"
+        },
+        {
+          "comida": "Mermelada",
+          "cantidad": 10,
+          "unidad": "gramos"
+        }
+      ]
+    ]
+  },
+  {
+    "nombre": "Almuerzo",
+    "opciones": [
+      [
+        {
+          "comida": "Arros",
+          "cantidad": 30,
+          "unidad": "gramos"
+        },
+        {
+          "comida": "Huevo",
+          "cantidad": 2,
+          "unidad": "unidades"
+        },
+        {
+          "comida": "Aceite",
+          "cantidad": 10,
+          "unidad": "gramos"
+        }
+      ],
+      [
+        {
+          "comida": "Pan",
+          "cantidad": 30,
+          "unidad": "gramos"
+        },
+        {
+          "comida": "Mantequilla",
+          "cantidad": 10,
+          "unidad": "gramos"
+        },
+        {
+          "comida": "Mermelada",
+          "cantidad": 10,
+          "unidad": "gramos"
+        }
+      ]
+    ]
+  },
+  {
+    "nombre": "Cena",
+    "opciones": [
+      [
+        {
+          "comida": "Arros",
+          "cantidad": 30,
+          "unidad": "gramos"
+        },
+        {
+          "comida": "Huevo",
+          "cantidad": 2,
+          "unidad": "unidades"
+        },
+        {
+          "comida": "Aceite",
+          "cantidad": 10,
+          "unidad": "gramos"
+        }
+      ],
+      [
+        {
+          "comida": "Pan",
+          "cantidad": 30,
+          "unidad": "gramos"
+        },
+        {
+          "comida": "Mantequilla",
+          "cantidad": 10,
+          "unidad": "gramos"
+        },
+        {
+          "comida": "Mermelada",
+          "cantidad": 10,
+          "unidad": "gramos"
+        }
+      ]
+    ]
+  }
+]

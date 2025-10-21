@@ -1,0 +1,104 @@
+[
+  {
+    "id": "1",
+    "tipo": "Pesos Ejercicios",
+    "ejercicios": [
+      {
+        "id": "1",
+        "nombreEjercicio": "Press Banca",
+        "historia_pesos": [
+          {
+            "id": "1",
+            "peso": "100",
+            "repeticiones": "10",
+            "fecha": "2020-01-01"
+          },
+          {
+            "id": "2",
+            "peso": "110",
+            "repeticiones": "10",
+            "fecha": "2020-01-02"
+          },
+          {
+            "id": "3",
+            "peso": "120",
+            "repeticiones": "10",
+            "fecha": "2020-01-03"
+          }
+        ]
+      },
+      {
+        "id": "2",
+        "nombreEjercicio": "Sentadilla",
+        "historia_pesos": [
+          {
+            "id": "1",
+            "peso": "120",
+            "repeticiones": "10",
+            "fecha": "2020-01-01"
+          },
+          {
+            "id": "2",
+            "peso": "110",
+            "repeticiones": "10",
+            "fecha": "2020-01-02"
+          },
+          {
+            "id": "3",
+            "peso": "100",
+            "repeticiones": "10",
+            "fecha": "2020-01-03"
+          }
+        ]
+      },
+      {
+        "id": "3",
+        "nombreEjercicio": "Peso Muerto",
+        "historia_pesos": [
+          {
+            "id": "1",
+            "peso": "100",
+            "repeticiones": "10",
+            "fecha": "2020-01-01"
+          },
+          {
+            "id": "2",
+            "peso": "130",
+            "repeticiones": "10",
+            "fecha": "2020-01-02"
+          },
+          {
+            "id": "3",
+            "peso": "150",
+            "repeticiones": "10",
+            "fecha": "2020-01-03"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "tipo": "Peso Corporal",
+    "pesos": [
+      {
+        "id": "1",
+        "peso": "100",
+        "unidad": "kg",
+        "fecha": "2020-01-01"
+      },
+      {
+        "id": "2",
+        "peso": "90",
+        "unidad": "kg",
+        "fecha": "2020-01-02"
+      },
+      {
+        "id": "3",
+        "peso": "80",
+        "unidad": "kg",
+        "fecha": "2020-01-03"
+      }
+    ]
+  }
+]

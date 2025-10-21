@@ -1,0 +1,30 @@
+[
+    {
+        "id": "1",
+        "nombre": "Science Sarms 1",
+        "precio": "25.50",
+        "precioOferta": "20.50",
+        "categoria": "1",
+        "fecha": "Sun Oct 15 2023 11:26:23 GMT-0500 (hora de Ecuador)",
+        "descripcion": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla euismod, nisl nec tincidunt tincidunt, nunc nisl aliquam nunc, nec aliquam nisl nunc nec nisl."
+    },
+    {
+        "id": "2",
+        "nombre": "Science Sarms 2",
+        "precio": "25.50",
+        "precioOferta": "25.50",
+        "categoria": "1",
+        "fecha": "Sun Oct 14 2023 11:26:23 GMT-0500 (hora de Ecuador)",
+        "descripcion": "Contiene: Componente 1, Comp 2, Componente 3"
+    },
+    {
+        "id": "3",
+        "nombre": "Proteina Whey 1",
+        "precio": "45",
+        "precioOferta": "45",
+        "categoria": "2",
+        "fecha": "Sun Oct 13 2023 10:26:23 GMT-0500 (hora de Ecuador)",
+        "descripcion": "Sabor Chocolate"
+    }
+    
+]

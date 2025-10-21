@@ -1,0 +1,55 @@
+{
+  "id": "1",
+  "id_usuario": "1",
+  "nombre": "Rutina 1",
+  "descripcion": "Rutina de prueba",
+  "dias": "Lunes, Miercoles y Viernes",
+  "caloriasAQuemar": "1450",
+  "ejercicios": [
+    {
+      "id": "1",
+      "nombre": "Sentadillas",
+      "leyenda": "Piernas y Gluteos",
+      "descripcion": "Sentadillas con peso",
+      "repeticiones": "10",
+      "series": "3",
+      "tipo": "pesas"
+    },
+    {
+      "id": "2",
+      "nombre": "Press de banca",
+      "leyenda": "Pecho y Triceps",
+      "descripcion": "Press de banca con barra",
+      "repeticiones": "10",
+      "series": "3",
+      "tipo": "pesas"
+    },
+    {
+      "id": "3",
+      "nombre": "Dominadas",
+      "leyenda": "Espalda Alta y Biceps",
+      "descripcion": "Dominadas con peso",
+      "repeticiones": "10",
+      "series": "3",
+      "tipo": "pesas"
+    },
+    {
+      "id": "4",
+      "nombre": "Remo Prono",
+      "leyenda": "Espalda Baja y Biceps",
+      "descripcion": "Remo con barra",
+      "repeticiones": "10",
+      "series": "3",
+      "tipo": "pesas"
+    },
+    {
+      "id": "5",
+      "nombre": "15min Cardio Ligero",
+      "leyenda": "Correr, Caminar y Bicicleta",
+      "descripcion": "Caminar por 15 minutos",
+      "repeticiones": "1",
+      "series": "1",
+      "tipo": "cardio"
+    }
+  ]
+}

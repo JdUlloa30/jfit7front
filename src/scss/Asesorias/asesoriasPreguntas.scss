@@ -1,0 +1,92 @@
+@import "../variables";
+
+#asesorias-preguntas {
+  .pregunta {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    img {
+      width: 90%;
+      border-radius: 100%;
+    }
+    h1 {
+      width: 80%;
+      font-size: 1.6rem;
+      text-align: center;
+    }
+    select {
+      // -webkit-appearance: none;
+      width: 70%;
+      text-align: center;
+      text-align-last: center;
+      padding: 5px 0;
+      font-size: 1.2rem;
+      font-weight: 600;
+      border-radius: 15px;
+      color: $primary-color;
+      background-color: $primary-color-opacity;
+      border-bottom: solid 10px transparent;
+      border-left: solid 0px transparent;
+      border-right: solid 0px transparent;
+      border-top: solid 10px transparent;
+    }
+    input{
+        width: 70%;
+        padding: 15px 0;
+        text-align: center;
+        font-size: 1.2rem;
+        font-weight: 600;
+        color: $primary-color;
+        background-color: $primary-color-opacity;
+        border: 2px solid $primary-color;
+        border-radius: 15px;
+    }
+  }
+  .lasts--container{
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 100px;
+    .points--container{
+        opacity: 0.6;
+        width: 100px;
+        display: flex;
+        justify-content: space-between;
+        svg{
+            fill: $primary-color-opacity;
+            transform: scale(0.6);
+            &.activo{
+                scale: (1.2);
+                fill: $primary-color;
+            }
+
+        }
+    }
+    .botones--container {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        margin-top: 10px;
+        button {
+            transform: scale(0.9);
+          padding: 15px 30px;
+          font-size: 1.2rem;
+          font-weight: 600;
+          border: none;
+          border-radius: 25px;
+          &:first-of-type {
+            color: black;
+            background-color: $sutil-color-transparency;
+          }
+          &:last-of-type {
+            color: white;
+            background-color: $primary-color;
+          }
+        }
+      }
+  }
+}
+

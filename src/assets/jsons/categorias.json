@@ -1,0 +1,23 @@
+[
+  {
+    "id": "1",
+    "nombre": "Sarms",
+    "descripcion": "Sarms",
+    "cantidaProductos": "10",
+    "icon": "bi bi-capsule"
+  },
+  {
+    "id": "2",
+    "nombre": "Proteinas",
+    "descripcion": "Proteinas",
+    "cantidaProductos": "10",
+    "icon": "bi bi-trash2-fill"
+  },
+  {
+    "id": "3",
+    "nombre": "Batidos",
+    "descripcion": "Batidos",
+    "cantidaProductos": "10",
+    "icon": "bi bi-cup-straw"
+  }
+]

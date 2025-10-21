@@ -1,0 +1,30 @@
+[
+    {
+        "id": "1",
+        "id_usuario": "1",
+        "asunto": "Futura Cita",
+        "contenido": "Futura Cita 21 de Noviembre del 2023",
+        "fecha": "2019-01-01 00:00:00"
+    },
+    {
+        "id": "2",
+        "id_usuario": "1",
+        "asunto": "Futura Cita",
+        "contenido": "Futura Cita 21 de Noviembre del 2023",
+        "fecha": "2019-01-01 00:00:00"
+    },
+    {
+        "id": "3",
+        "id_usuario": "1",
+        "asunto": "Terminacion Plan",
+        "contenido": "Su plan terminara el 21 de Noviembre del 2023",
+        "fecha": "2019-01-01 00:00:00"
+    },
+    {
+        "id": "4",
+        "id_usuario": "1",
+        "asunto": "Futura Cita",
+        "contenido": "Futura Cita 21 de Noviembre del 2023",
+        "fecha": "2019-01-01 00:00:00"
+    }
+]

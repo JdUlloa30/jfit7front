@@ -1,0 +1,42 @@
+[
+    {
+        "id": "1",
+        "id_usuario": "1",
+        "asunto": "Asunto 1",
+        "contenido": "Contenido 1",
+        "id_pedido": "1",
+        "fecha": "2019-01-01 00:00:00"
+    },
+    {
+        "id": "2",
+        "id_usuario": "2",
+        "asunto": "Asunto 2",
+        "contenido": "Contenido 2",
+        "id_pedido": "2",
+        "fecha": "2019-01-01 00:00:00"
+    },
+    {
+        "id": "3",
+        "id_usuario": "3",
+        "asunto": "Asunto 3",
+        "contenido": "Contenido 3",
+        "id_pedido": "3",
+        "fecha": "2019-01-01 00:00:00"
+    },
+    {
+        "id": "4",
+        "id_usuario": "4",
+        "asunto": "Asunto 4",
+        "contenido": "Contenido 4",
+        "id_pedido": "4",
+        "fecha": "2019-01-01 00:00:00"
+    },
+    {
+        "id": "5",
+        "id_usuario": "5",
+        "asunto": "Asunto 5",
+        "contenido": "Contenido 5",
+        "id_pedido": "5",
+        "fecha": "2019-01-01 00:00:00"
+    }
+]
